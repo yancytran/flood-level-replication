@@ -2,7 +2,7 @@
 
 Reproduction of the STURM-FloodDepth flood-level classifier, a data-leakage audit, and a pilot test on flood photos from Hanoi.
 
-[Paper](docs/paper.pdf) | [Website](https://yancytran.github.io/flood-level-replication/) | [Dataset](TODO) | [Model](TODO)
+[Paper](docs/paper.pdf) | [Website](https://yancytran.github.io/flood-level-replication/) | [Dataset](https://huggingface.co/datasets/anhs2608/flood-level-replication) | [Model](https://huggingface.co/anhs2608/flooddepth-resnetv2-50-sturm)
 
 ## Overview
 
