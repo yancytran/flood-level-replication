@@ -1,0 +1,2 @@
+config,protocol,seed,leak_pct,ci_lo,ci_hi,val_acc,test_acc,test_macro_f1,test_qwk,test_mae,test_adjacent_err,seconds
+tfhub_resnetv2_50_aug,E0 split của tác giả,-1,65.0,0.5662117433374982,0.6686185783578601,0.6477611940298508,0.611764705882353,0.6229482171521555,0.8247361431467114,0.4323529411764706,0.8863636363636364,770.3
