@@ -130,7 +130,7 @@ footer p{margin:0;max-width:760px}
 <div>
 <h1>How far can flood‑level predictions from car images be trusted?</h1>
 <p class="sub">Reproduction, data leakage and a Hanoi pilot</p>
-<p class="who">Trần Ngọc Cẩm, Lê Phương Anh, Trần Thị Ngọc Ánh<span>Foreign Trade University, 2026</span></p>
+<p class="who">Ngoc Cam Tran, Phuong Anh Le, Thi Ngoc Anh Tran<span>Foreign Trade University, 2026</span></p>
 <div class="links" id="links"></div>
 </div>
 <div class="gauge">
@@ -160,7 +160,7 @@ footer p{margin:0;max-width:760px}
 <main>
 <section id="abstract"><div class="wrap">
 <h2>Abstract</h2>
-<p class="text">Images of flooded cars can serve as a reference for water depth, and models classify them into five flood levels. We retrain the published STURM-FloodDepth classifier and test how far it can be trusted in terms of reproducibility, data leakage, and confidence on Hanoi images; we reproduce its frozen-backbone score but not its fine-tuned score. In the official split, 65.0% of test crops share a source image with a training crop; with a frozen backbone, random splits reach a macro-F1 of 0.633, whereas splits grouped by source image reach 0.601, a difference of 3.2 percentage points (95% CI 1.1–5.3). On 113 Hanoi crops, our fine-tuned model reaches a macro-F1 of 0.572, and the AUROC of its confidence is 0.640 (95% CI 0.524–0.752); however, both values change with the annotator. We recommend splitting this dataset by source image and using confidence only as an aid in selecting crops for human review.</p>
+<p class="text">Images of flooded cars can serve as a reference for water depth, and models classify them into five flood levels. We retrain the published STURM-FloodDepth classifier and test how far it can be trusted in terms of reproducibility, data leakage, and confidence on Hanoi images; we reproduce its frozen-backbone score but not its fine-tuned score. In the official split, 65.0% of test crops share a source image with a training crop; with a frozen backbone, random splits reach a macro-F1 of 0.633, whereas splits grouped by source image reach 0.601, 3.2 percentage points lower (95% CI 1.1–5.3); the fine-tuned comparison is inconclusive. On 113 Hanoi crops, our fine-tuned model reaches a macro-F1 of 0.572, and the AUROC of its confidence is 0.640 (95% CI 0.524–0.752); both values change with the annotator. We recommend splitting this dataset by source image and using confidence only to help select crops for human review.</p>
 </div></section>
 
 <section id="rq1"><div class="wrap">

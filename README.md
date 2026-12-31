@@ -2,7 +2,7 @@
 
 Reproduction of the STURM-FloodDepth flood-level classifier, a data-leakage audit, and a pilot test on flood photos from Hanoi.
 
-[Paper](docs/paper.pdf) | [Website](TODO) | [Dataset](TODO) | [Model](TODO)
+[Paper](docs/paper.pdf) | [Website](https://yancytran.github.io/flood-level-replication/) | [Dataset](TODO) | [Model](TODO)
 
 ## Overview
 
@@ -35,6 +35,7 @@ notebooks/   01 leakage audit and frozen model | 02 fine-tuning | 03 Hanoi pilot
 results/     frozen, finetuned, finetuned_augmentation, hanoi: csv and json files with the scores
 splits/      official train, val and test lists; the 20 random and 20 grouped splits
 docs/        project website (GitHub Pages) and paper
+huggingface/ dataset card, Hanoi annotations and model card published on Hugging Face
 ```
 
 ## Data

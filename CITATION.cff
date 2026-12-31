@@ -5,9 +5,9 @@ type: software
 date-released: 2026-12-31
 license: MIT
 authors:
-  - family-names: "Trần"
-    given-names: "Ngọc Cẩm"
-  - family-names: "Lê"
-    given-names: "Phương Anh"
-  - family-names: "Trần"
-    given-names: "Thị Ngọc Ánh"
+  - family-names: "Tran"
+    given-names: "Ngoc Cam"
+  - family-names: "Le"
+    given-names: "Phuong Anh"
+  - family-names: "Tran"
+    given-names: "Thi Ngoc Anh"
