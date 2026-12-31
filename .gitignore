@@ -1,0 +1,7 @@
+*.zip
+*.npy
+*.npz
+*.jpg
+*.jpeg
+*.webp
+.ipynb_checkpoints/

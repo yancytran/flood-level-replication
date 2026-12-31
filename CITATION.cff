@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "How far can flood-level predictions from car images be trusted? Reproduction, data leakage and a Hanoi pilot"
+type: software
+date-released: 2026-12-31
+license: MIT
+authors:
+  - family-names: "Trần"
+    given-names: "Ngọc Cẩm"
+  - family-names: "Lê"
+    given-names: "Phương Anh"
+  - family-names: "Trần"
+    given-names: "Thị Ngọc Ánh"
